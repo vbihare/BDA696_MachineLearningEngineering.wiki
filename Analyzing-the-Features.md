@@ -42,3 +42,5 @@ Based on the type of response and the type of predictor, the response vs Predict
 
 All the above plots did not significantly help to determine the relationship, hence we will include all the predictors for model building. The next step is model building and their analysis.
 
+Next:[Model Building](https://github.com/vbihare/BDA696_MachineLearningEngineering/wiki/Model-Building-and-Results)
+
