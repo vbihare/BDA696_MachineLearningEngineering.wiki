@@ -5,4 +5,5 @@ As we have seen various features were developed and hence to analyze and underst
 * Difference with Mean of Response plots
 * Correlation matrix- To understand which variables are highly correlated and may cause problems in model building
 * Response vs Predictor plots
+* Ranking and Variable Importance
 
