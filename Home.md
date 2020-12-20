@@ -30,3 +30,4 @@ Read more about baseball below:
 2. [Baseball for begineers](https://www.pbs.org/kenburns/baseball/beginners/)
 3. [Cricket fans who are interested in Baseball](https://www.reddit.com/r/baseball/comments/33wryl/cricket_fan_who_wants_to_understand_baseball/)
 
+Next: [About the Data](https://github.com/vbihare/BDA696_MachineLearningEngineering/wiki/About-the-Data)
