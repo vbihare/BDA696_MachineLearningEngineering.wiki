@@ -90,3 +90,4 @@ Random Forest         0.5337
 Logistic Regression   0.55
 SVM                   0.54
 
+Next: [Conclusion](https://github.com/vbihare/BDA696_MachineLearningEngineering/wiki/Conclusion)
