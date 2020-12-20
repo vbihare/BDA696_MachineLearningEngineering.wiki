@@ -23,3 +23,4 @@ Each of these stats was calculated for both the home and away teams. That made t
 
 These features were aggregated together in features.csv for further analysis in python. 
 
+Next: [Feature Analysis](https://github.com/vbihare/BDA696_MachineLearningEngineering/wiki/Analyzing-the-Features)
