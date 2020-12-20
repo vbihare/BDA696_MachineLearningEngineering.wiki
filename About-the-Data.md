@@ -4,8 +4,8 @@
 
 2. The dataset consists of 20+ tables like annual_verage, batter_counts, book, box_score, fixstealing, etc.
 3. Let's look into some major tables used for this project:
-  a. Team_batting_counts- This table consists of the basics of every game like- game_id(every game has unique id), team_id, opponent_team_id, atBat, Hit, caughtstealing, etc.
-  b. game- This table defines a description of each game that took place like- local_date(date when the game was played), inning_loaded, home_pitcher, away_picture, etc.
+ * Team_batting_counts- This table consists of the basics of every game like- game_id(every game has unique id), team_id, opponent_team_id, atBat, Hit, caughtstealing, etc.
+ * game- This table defines a description of each game that took place like- local_date(date when the game was played), inning_loaded, home_pitcher, away_picture, etc.
 
 These were the major two tables used for the data analysis. We have joined these tables on game_id. 
 
