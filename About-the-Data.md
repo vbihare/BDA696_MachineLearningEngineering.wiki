@@ -25,3 +25,5 @@ For this project, we are trying to predict if the Home team wins or not. This wa
 when b.away_runs < b.home_runs then 1
 when b.away_runs > b.home_runs then 0 
 else 0 end as Home_team_wins
+
+Next: [Feature Engineering](https://github.com/vbihare/BDA696_MachineLearningEngineering/wiki/Baseball:-Features)
